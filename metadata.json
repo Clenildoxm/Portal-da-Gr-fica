@@ -1,0 +1,8 @@
+{
+  "name": "Portal da Gráfica",
+  "description": "Aplicativo completo para gráfica rápida e digital: calculadora de orçamentos em tempo real, catálogo de produtos, visualizador de arte, assistente de design por Inteligência Artificial (Gemini) e painel administrativo de pedidos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
